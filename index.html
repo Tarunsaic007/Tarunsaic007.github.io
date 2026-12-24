@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Tarunsai Chukkala — AI Engineer & Software Developer in Toronto/GTA, Canada. Agentic AI, RAG systems, local LLM applications, and full-stack software. View projects, experience, and contact details." />
+<meta name="author" content="Tarunsai Chukkala" />
+<meta name="keywords" content="AI Engineer, Machine Learning Engineer, Generative AI, Agentic AI, RAG, AutoGen, Ollama, FastAPI, Python Developer, Toronto, Canada" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Tarunsai Chukkala — AI Engineer & Software Developer" />
+<meta property="og:description" content="Agentic AI, RAG pipelines, and production software. Based in Toronto/GTA, Ontario, Canada. Open to AI, ML, and software engineering roles." />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:," />
+<title>Tarunsai Chukkala — AI Engineer &amp; Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Tarunsai Chukkala","jobTitle":"AI Engineer & Software Developer","email":"mailto:tarunsaic007@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"Ontario","addressCountry":"CA"},"sameAs":["https://github.com/Tarunsaic007","https://www.linkedin.com/in/tarunsai-chukkala"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"George Brown College"},{"@type":"CollegeOrUniversity","name":"Conestoga College"},{"@type":"CollegeOrUniversity","name":"Mumbai University"}]}
+</script>
+<style>
+:root{
+  --bg:#090d13; --bg2:#0c1119; --panel:#101722; --panel2:#131c2b;
+  --line:#1f2a3d; --line-soft:#182234;
+  --text:#eef2f7; --muted:#a7b3c4; --faint:#7c8a9e;
+  --accent:#2dd4bf; --accent-dim:#134e4a; --accent-ink:#06231f;
+  --sky:#7dd3fc; --amber:#fbbf24; --violet:#c4b5fd;
+  --radius:16px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:"Sora",system-ui,sans-serif;line-height:1.15;margin:0;letter-spacing:-.02em}
+p{margin:0}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.skip{position:fixed;left:10px;top:10px;transform:translateY(-300%);background:var(--accent);color:var(--accent-ink);padding:10px 16px;font-weight:700;z-index:200;border-radius:10px}
+.skip:focus{transform:none}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+/* ---------- Nav ---------- */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(9,13,19,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand .mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--accent-dim);color:var(--accent);font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:600;border:1px solid #1d6a5f}
+.brand small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.7rem;color:var(--faint);letter-spacing:.04em}
+nav.links{display:flex;gap:4px;margin-left:auto}
+nav.links a{color:var(--muted);font-weight:600;font-size:.93rem;padding:10px 12px;border-radius:9px;min-height:40px;display:inline-flex;align-items:center}
+nav.links a:hover{color:var(--text);background:var(--panel);text-decoration:none}
+.nav-cta{margin-left:6px}
+.menu-btn{display:none;margin-left:auto;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;min-width:44px;min-height:44px;font-size:1.15rem;cursor:pointer}
+
+/* ---------- Buttons / chips ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.97rem;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:background .15s,border-color .15s,transform .15s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:#5eead4}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{background:var(--panel);border-color:#2c3c56}
+.btn-small{min-height:42px;padding:9px 16px;font-size:.9rem;border-radius:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:var(--panel2);border:1px solid var(--line-soft);color:var(--muted);font-size:.83rem;font-weight:600}
+.tag{font-family:"JetBrains Mono",monospace;font-size:.76rem;padding:4px 9px;border-radius:7px;background:#0d1622;border:1px solid var(--line-soft);color:#9fd8ce;white-space:nowrap}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-soft)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(720px 420px at 82% -10%,rgba(45,212,191,.13),transparent 65%),radial-gradient(560px 380px at -10% 30%,rgba(125,211,252,.07),transparent 65%);pointer-events:none}
+.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:44px;padding-top:64px;padding-bottom:56px;align-items:start}
+.status{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid #1d6a5f;background:rgba(19,78,74,.35);color:#99f6e4;border-radius:999px;font-size:.86rem;font-weight:700}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(45,212,191,.18)}
+.hero h1{font-size:clamp(2.35rem,5.4vw,3.7rem);font-weight:800;margin:20px 0 6px}
+.hero .role{font-family:"Sora",sans-serif;font-size:clamp(1.2rem,2.6vw,1.65rem);font-weight:600;color:var(--accent);letter-spacing:-.01em}
+.hero .lede{color:var(--muted);font-size:1.08rem;max-width:38em;margin-top:18px}
+.hero .lede strong{color:var(--text)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-social{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hero-social a{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:9px 15px;border:1px solid var(--line-soft);border-radius:10px;color:var(--muted);font-weight:700;font-size:.9rem;background:rgba(16,23,34,.6)}
+.hero-social a:hover{color:var(--text);border-color:#2c3c56;text-decoration:none}
+.roles{margin-top:30px}
+.roles p{font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+.roles .chips{display:flex;flex-wrap:wrap;gap:8px}
+
+.glance{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:24px}
+.glance h2{font-size:.82rem;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);font-family:"Manrope",sans-serif;font-weight:800;margin-bottom:16px}
+.glance dl{margin:0;display:grid;gap:14px}
+.glance dt{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.glance dd{margin:2px 0 0;font-weight:600;font-size:.98rem}
+.glance .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line-soft);text-align:center}
+.glance .stats b{display:block;font-family:"Sora",sans-serif;font-size:1.45rem;color:var(--accent)}
+.glance .stats span{font-size:.74rem;color:var(--faint);font-weight:700;line-height:1.35;display:block}
+
+/* ---------- Sections ---------- */
+section{padding:72px 0}
+section.alt{background:var(--bg2);border-block:1px solid var(--line-soft)}
+.sec-head{max-width:46em;margin-bottom:38px}
+.sec-head .kicker{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.06em}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:750;margin:8px 0 10px}
+.sec-head p{color:var(--muted)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:44px;align-items:start}
+.about-grid .prose p{color:var(--muted);margin-bottom:16px}
+.about-grid .prose p strong{color:var(--text)}
+.bring{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px}
+.bring h3{font-size:1rem;margin-bottom:14px}
+.bring ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bring li{display:flex;gap:11px;color:var(--muted);font-size:.96rem}
+.bring li b{color:var(--text)}
+.bring .tick{flex:none;width:22px;height:22px;margin-top:2px;border-radius:7px;background:var(--accent-dim);color:var(--accent);display:grid;place-items:center;font-size:.78rem;font-weight:800}
+
+/* ---------- Projects ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px}
+.filter-btn{min-height:42px;padding:9px 17px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font-weight:700;font-size:.9rem;cursor:pointer;font-family:inherit}
+.filter-btn:hover{color:var(--text)}
+.filter-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.projects{display:grid;gap:22px}
+.project{background:var(--panel);border:1px solid var(--line-soft);border-radius:20px;padding:28px;transition:border-color .15s}
+.project:hover{border-color:#2a3a54}
+.project[hidden]{display:none}
+.proj-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.badge{font-size:.74rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.badge-done{background:rgba(19,78,74,.5);color:#99f6e4;border:1px solid #1d6a5f}
+.badge-intern{background:rgba(12,47,72,.55);color:#bae6fd;border:1px solid #155e85}
+.badge-dev{background:rgba(69,45,5,.5);color:#fde68a;border:1px solid #92600a}
+.proj-meta{color:var(--faint);font-size:.88rem;font-weight:600}
+.project h3{font-size:1.42rem;font-weight:750}
+.project .summary{color:var(--muted);margin-top:10px;max-width:52em}
+.proj-results{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.result{display:inline-flex;gap:7px;align-items:baseline;background:#0d1622;border:1px solid var(--line-soft);border-radius:10px;padding:8px 13px;font-size:.88rem;color:var(--muted);font-weight:600}
+.result b{color:var(--accent);font-family:"Sora",sans-serif}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.proj-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}
+.case{display:none;margin-top:24px;padding-top:24px;border-top:1px solid var(--line-soft)}
+.case.open{display:block}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 34px}
+.case h4{font-size:.8rem;letter-spacing:.11em;text-transform:uppercase;color:var(--faint);margin:0 0 8px;font-family:"Manrope",sans-serif;font-weight:800}
+.case p,.case li{color:var(--muted);font-size:.96rem}
+.case ul{margin:0;padding-left:19px;display:grid;gap:6px}
+.case .wide{grid-column:1/-1}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+.flow .step{background:#0d1622;border:1px solid var(--line);border-radius:11px;padding:10px 13px;font-size:.86rem;font-weight:700;color:var(--text);display:flex;flex-direction:column;justify-content:center;max-width:210px}
+.flow .step small{color:var(--faint);font-weight:600;font-size:.76rem;line-height:1.4}
+.flow .arrow{align-self:center;color:var(--accent);font-weight:800}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill-card{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px}
+.skill-card h3{font-size:1rem;margin-bottom:6px}
+.skill-card .note{color:var(--faint);font-size:.86rem;margin-bottom:15px}
+.skill-card .tags{margin-top:0}
+
+/* ---------- Timeline ---------- */
+.timeline{display:grid;gap:0;max-width:860px}
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;padding:28px 0;border-top:1px solid var(--line-soft)}
+.job:first-child{border-top:0;padding-top:4px}
+.job .when{font-family:"JetBrains Mono",monospace;font-size:.85rem;color:var(--accent);font-weight:600;padding-top:4px}
+.job .when span{display:block;color:var(--faint);font-family:"Manrope",sans-serif;font-weight:600;margin-top:3px}
+.job h3{font-size:1.22rem}
+.job .org{color:var(--sky);font-weight:700;margin-top:3px}
+.job p{color:var(--muted);margin-top:10px}
+.job ul{color:var(--muted);margin:12px 0 0;padding-left:19px;display:grid;gap:7px}
+.job ul b{color:var(--text)}
+
+/* ---------- Education ---------- */
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.edu{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:24px}
+.edu .years{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:.83rem;font-weight:600}
+.edu h3{font-size:1.12rem;margin:10px 0 5px}
+.edu .school{color:var(--sky);font-weight:700}
+.edu p{color:var(--muted);font-size:.94rem;margin-top:10px}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,1.35fr);gap:40px;align-items:start}
+.contact-cards{display:grid;gap:13px}
+.contact-card{display:flex;gap:15px;align-items:flex-start;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:18px 20px;color:var(--text)}
+a.contact-card:hover{border-color:#2c3c56;text-decoration:none}
+.contact-card .ico{flex:none;width:42px;height:42px;border-radius:11px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;font-size:1.05rem}
+.contact-card small{display:block;color:var(--faint);font-weight:800;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
+.contact-card b{display:block;font-size:1rem;word-break:break-all}
+.contact-card .sub{display:block;margin-top:2px;color:var(--muted);font-size:.9rem;font-weight:600}
+.copy-row{display:flex;gap:10px;align-items:center;margin-top:4px;flex-wrap:wrap}
+.copy-msg{color:var(--accent);font-weight:700;font-size:.9rem;min-height:1.4em}
+form.contact-form{background:var(--panel);border:1px solid var(--line-soft);border-radius:20px;padding:26px}
+form.contact-form h3{font-size:1.2rem;margin-bottom:6px}
+form.contact-form>p{color:var(--muted);font-size:.95rem;margin-bottom:20px}
+.field{margin-bottom:16px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px}
+input,textarea{width:100%;background:#0b111b;border:1px solid var(--line);border-radius:11px;color:var(--text);padding:13px 15px;font:inherit;font-size:1rem;min-height:48px}
+textarea{min-height:132px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#5d6d82}
+input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.form-note{color:var(--faint);font-size:.86rem;margin-top:13px}
+
+/* ---------- Footer / checklist ---------- */
+footer{border-top:1px solid var(--line-soft);padding:36px 0 46px;color:var(--faint);font-size:.92rem}
+.foot-in{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}
+.foot-links{display:flex;gap:6px;flex-wrap:wrap}
+.foot-links a{color:var(--muted);font-weight:700;padding:10px 11px;min-height:40px;display:inline-flex;align-items:center}
+.checklist{margin-top:30px;background:var(--panel);border:1px dashed #33455f;border-radius:var(--radius);padding:6px 22px}
+.checklist summary{cursor:pointer;font-weight:800;color:var(--text);padding:16px 0;min-height:44px}
+.checklist ul{color:var(--muted);margin:0 0 18px;padding-left:20px;display:grid;gap:8px;font-size:.95rem}
+.checklist b{color:var(--text)}
+
+/* Reveal (subtle, motion-safe) */
+.reveal{transition:opacity .55s ease,transform .55s ease}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn:hover{transform:none}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:920px){
+  .hero-in{grid-template-columns:1fr;gap:34px;padding-top:44px;padding-bottom:46px}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .skills-grid,.edu-grid{grid-template-columns:1fr 1fr}
+  .case-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  nav.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);border-bottom:1px solid var(--line);padding:12px 18px 18px;gap:2px}
+  nav.links.open{display:flex}
+  nav.links a{padding:13px 12px;font-size:1rem}
+  .nav-cta{display:none}
+  .menu-btn{display:block}
+  section{padding:52px 0}
+  .job{grid-template-columns:1fr;gap:8px}
+  .field-row{grid-template-columns:1fr}
+  .project{padding:22px}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (max-width:560px){
+  .skills-grid,.edu-grid{grid-template-columns:1fr}
+  .glance .stats b{font-size:1.25rem}
+  .brand small{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Tarunsai Chukkala — home">
+      <span class="mark" aria-hidden="true">TC</span>
+      <span>Tarunsai Chukkala<small>AI ENGINEER · SOFTWARE DEVELOPER</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu">☰</button>
+    <nav class="links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-small nav-cta" href="mailto:tarunsaic007@gmail.com?subject=Resume%20request%20—%20Tarunsai%20Chukkala">Request Resume</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="status"><span class="dot" aria-hidden="true"></span> Open to AI, ML &amp; software roles · Toronto/GTA &amp; Remote Canada</span>
+      <h1>Tarunsai Chukkala</h1>
+      <p class="role">AI Engineer &amp; Software Developer</p>
+      <p class="lede">I build <strong>agentic AI systems, RAG pipelines, and production software</strong> — from a four-agent research assistant built during my AI research internship, to local-first LLM applications with tested, public code. Behind the AI work is <strong>2+ years of full-stack development</strong> and postgraduate training in applied AI and cloud computing.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects ↓</a>
+        <a class="btn btn-ghost" href="mailto:tarunsaic007@gmail.com?subject=Resume%20request%20—%20Tarunsai%20Chukkala&amp;body=Hi%20Tarunsai%2C%0A%0AI%27d%20like%20a%20copy%20of%20your%20resume.%0A%0A">Request Resume (PDF)</a>
+      </div>
+      <div class="hero-social">
+        <a href="https://github.com/Tarunsaic007" target="_blank" rel="noopener">⌥ GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/tarunsai-chukkala" target="_blank" rel="noopener">in LinkedIn ↗</a>
+        <a href="mailto:tarunsaic007@gmail.com">✉ tarunsaic007@gmail.com</a>
+      </div>
+      <div class="roles">
+        <p>Roles I'm targeting</p>
+        <div class="chips">
+          <span class="chip">AI Engineer</span><span class="chip">Machine Learning Engineer</span>
+          <span class="chip">Generative AI Engineer</span><span class="chip">Agentic AI Developer</span>
+          <span class="chip">Python Developer</span><span class="chip">Software / Full-Stack Developer</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="glance" aria-label="Profile at a glance">
+      <h2>At a glance</h2>
+      <dl>
+        <div><dt>Location</dt><dd>Toronto / GTA, Ontario, Canada</dd></div>
+        <div><dt>Work authorization</dt><dd>Full-time work permit holder in Canada — no sponsorship required</dd></div>
+        <div><dt>Focus</dt><dd>Agentic AI · RAG · Local LLMs · Backend &amp; full-stack</dd></div>
+        <div><dt>Education</dt><dd>PG Diploma, Applied AI Solutions — George Brown College</dd></div>
+        <div><dt>Availability</dt><dd>Available for immediate start</dd></div>
+      </dl>
+      <div class="stats">
+        <div><b>10</b><span>GitHub repositories · 7 public</span></div>
+        <div><b>3</b><span>featured tested projects · 37 tests passing</span></div>
+        <div><b>4</b><span>agents in research system</span></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">01 · ABOUT</span>
+      <h2>Software engineer first, AI specialist by training</h2>
+    </div>
+    <div class="about-grid">
+      <div class="prose reveal">
+        <p>I started as a <strong>full-stack software engineer</strong> in Mumbai, building C#/.NET and Angular applications backed by SQL databases for over two years. That foundation — APIs, data modelling, shipping and maintaining real systems — is what I now bring to AI engineering.</p>
+        <p>In Canada I completed postgraduate diplomas in <strong>Virtualization &amp; Cloud Computing</strong> (Conestoga College) and <strong>Applied AI Solutions</strong> (George Brown College), then put the training to work as an <strong>AI Research Intern at Kinectrics</strong> in Toronto, where I built a multi-agent research assistant using AutoGen — specialized Classifier, Planner, Researcher, and Critic agents working together.</p>
+        <p>Since then I've been building in public: a <strong>RAG document Q&amp;A system</strong> with hybrid retrieval and page-level citations, a <strong>local AutoML agent</strong> that uses an on-device LLM to choose modelling strategies, and a <strong>data warehouse ETL pipeline</strong> with data-quality quarantine. Each one ships with automated tests, because AI systems deserve the same engineering discipline as any production software.</p>
+        <p>I'm now looking for an <strong>AI Engineer, ML Engineer, or software developer role</strong> in the GTA or remote across Canada, where I can build LLM-powered products that are reliable, evaluated, and genuinely useful.</p>
+      </div>
+      <div class="bring reveal">
+        <h3>What I bring to a team</h3>
+        <ul>
+          <li><span class="tick">✓</span><span><b>Agentic systems</b> — multi-agent design with AutoGen: planning, research, and critic-review loops</span></li>
+          <li><span class="tick">✓</span><span><b>RAG that cites its sources</b> — hybrid TF-IDF + BERT retrieval with page-level citations</span></li>
+          <li><span class="tick">✓</span><span><b>Local-first LLM apps</b> — Ollama-powered tools where data never leaves the machine</span></li>
+          <li><span class="tick">✓</span><span><b>Production habits</b> — FastAPI backends, REST APIs, automated tests, Docker, CI/CD</span></li>
+          <li><span class="tick">✓</span><span><b>Full-stack range</b> — C#/.NET, Angular, React, PostgreSQL, SQL Server, AWS &amp; GCP</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">02 · FEATURED PROJECTS</span>
+      <h2>Work you can inspect, not just read about</h2>
+      <p>Completed projects link to public GitHub repositories with automated tests. Internship work is labelled as such, and concepts still in development are clearly marked — no inflated claims, no invented metrics.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">All projects</button>
+      <button class="filter-btn" data-filter="completed" aria-pressed="false">Completed · public code</button>
+      <button class="filter-btn" data-filter="internship" aria-pressed="false">Internship work</button>
+      <button class="filter-btn" data-filter="development" aria-pressed="false">In development</button>
+    </div>
+
+    <div class="projects">
+
+      <!-- Multi-agent (internship) -->
+      <article class="project reveal" data-cat="internship">
+        <div class="proj-top"><span class="badge badge-intern">Internship work</span><span class="proj-meta">Kinectrics · Toronto · May–Sep 2025</span></div>
+        <h3>Multi-Agent AI Research Assistant</h3>
+        <p class="summary">A research assistant built during my AI Research Intern role at Kinectrics, where four specialized AutoGen agents — <strong>Classifier, Planner, Researcher, and Critic</strong> — divide a research task between them instead of relying on a single prompt. The Critic reviews the Researcher's output before anything is presented as an answer.</p>
+        <div class="proj-results">
+          <span class="result"><b>4</b> specialized agents</span>
+          <span class="result"><b>AutoGen</b> multi-agent orchestration</span>
+          <span class="result">Built in an industry research setting</span>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">AutoGen</span><span class="tag">LLMs</span><span class="tag">Multi-Agent Systems</span><span class="tag">Prompt Engineering</span></div>
+        <div class="proj-actions">
+          <button class="btn btn-ghost btn-small case-toggle" aria-expanded="false">Read case study</button>
+        </div>
+        <div class="case">
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>Single-prompt LLM answers to research questions are hard to trust: no decomposition of the task, no separation between gathering evidence and judging it, and no review step before an answer reaches the user.</p></div>
+            <div><h4>My implementation</h4><p>I designed the agent roles and their handoffs: the Classifier routes the request, the Planner breaks it into research steps, the Researcher gathers and synthesizes material, and the Critic challenges the draft for gaps and unsupported claims before final output.</p></div>
+            <div class="wide"><h4>Architecture</h4>
+              <div class="flow" role="img" aria-label="Architecture: user question to Classifier agent, then Planner, Researcher, Critic review loop, then final answer">
+                <span class="step">Research question<small>from the user</small></span><span class="arrow">→</span>
+                <span class="step">Classifier<small>routes &amp; scopes the request</small></span><span class="arrow">→</span>
+                <span class="step">Planner<small>decomposes into steps</small></span><span class="arrow">→</span>
+                <span class="step">Researcher<small>gathers &amp; synthesizes</small></span><span class="arrow">→</span>
+                <span class="step">Critic<small>reviews &amp; challenges</small></span><span class="arrow">→</span>
+                <span class="step">Final answer<small>reviewed output</small></span>
+              </div>
+            </div>
+            <div><h4>Technical challenges</h4><ul>
+              <li>Keeping each agent's responsibility narrow so roles don't blur or duplicate work</li>
+              <li>Designing the Critic loop so review improves answers without endless back-and-forth</li>
+              <li>Prompt design per role — each agent needs different instructions and output shape</li>
+            </ul></div>
+            <div><h4>Outcome</h4><p>Delivered as part of my internship at Kinectrics (May–Sep 2025). The code belongs to the internship context, so there is no public repository or live demo — I'm happy to walk through the design and my role in an interview.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PDF RAG -->
+      <article class="project reveal" data-cat="completed">
+        <div class="proj-top"><span class="badge badge-done">Completed · Public repo</span><span class="proj-meta">Personal project</span></div>
+        <h3>PDF Question Answering with RAG</h3>
+        <p class="summary">Ask questions of a PDF and get answers grounded in the document — with <strong>page-level citations</strong> so every claim can be checked. Retrieval is hybrid: <strong>TF-IDF</strong> for exact-term matching combined with <strong>BERT embeddings</strong> for semantic similarity, so it handles both keyword-heavy and paraphrased questions.</p>
+        <div class="proj-results">
+          <span class="result"><b>14</b> automated tests passing</span>
+          <span class="result"><b>Hybrid</b> TF-IDF + BERT retrieval</span>
+          <span class="result"><b>Page citations</b> on every answer</span>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">BERT</span><span class="tag">TF-IDF</span><span class="tag">NLP</span><span class="tag">Pytest</span></div>
+        <div class="proj-actions">
+          <a class="btn btn-primary btn-small" href="https://github.com/Tarunsaic007/pdf-qa--rag" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <button class="btn btn-ghost btn-small case-toggle" aria-expanded="false">Read case study</button>
+        </div>
+        <div class="case">
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>Long PDFs bury the answer. Keyword search misses paraphrases; pure semantic search misses exact terms like names, codes, and figures. And an answer without a source is just another claim to verify.</p></div>
+            <div><h4>My implementation</h4><p>Built the full pipeline: PDF text extraction and chunking with page tracking, dual indexing (TF-IDF + BERT embeddings), score fusion for ranking, and answer generation constrained to retrieved passages with their page numbers attached.</p></div>
+            <div class="wide"><h4>Architecture</h4>
+              <div class="flow" role="img" aria-label="Architecture: PDF ingestion, chunking with page metadata, TF-IDF and BERT indexes, hybrid retrieval, answer with page citations">
+                <span class="step">PDF document<small>user supplied</small></span><span class="arrow">→</span>
+                <span class="step">Extract &amp; chunk<small>page metadata kept</small></span><span class="arrow">→</span>
+                <span class="step">Dual index<small>TF-IDF + BERT embeddings</small></span><span class="arrow">→</span>
+                <span class="step">Hybrid retrieval<small>fused ranking</small></span><span class="arrow">→</span>
+                <span class="step">Grounded answer<small>with page citations</small></span>
+              </div>
+            </div>
+            <div><h4>Technical challenges</h4><ul>
+              <li>Fusing lexical and semantic scores that live on different scales into one ranking</li>
+              <li>Preserving page provenance through chunking so citations stay accurate</li>
+              <li>Keeping answers grounded in retrieved text rather than model memory</li>
+            </ul></div>
+            <div><h4>Results</h4><p>Working end-to-end system in a public repository with <strong>14 automated tests passing</strong>, covering ingestion, retrieval, and citation behaviour. Demo recorded from a fresh clone using TF-IDF mode.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- AutoML -->
+      <article class="project reveal" data-cat="completed">
+        <div class="proj-top"><span class="badge badge-done">Completed · Public repo</span><span class="proj-meta">Personal project</span></div>
+        <h3>Local AI Agent for Automated ML Pipelines</h3>
+        <p class="summary">Upload a CSV and an agent does the modelling legwork: it profiles the data, asks a <strong>local LLM (via Ollama)</strong> to decide the modelling strategy, trains and compares candidate models, and returns the best one. Everything runs <strong>on your own machine</strong> — the data never leaves it.</p>
+        <div class="proj-results">
+          <span class="result"><b>87.5%</b> accuracy in recorded demo*</span>
+          <span class="result"><b>5</b> automated tests passing</span>
+          <span class="result"><b>100% local</b> — no cloud API</span>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Ollama</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span><span class="tag">REST APIs</span></div>
+        <div class="proj-actions">
+          <a class="btn btn-primary btn-small" href="https://github.com/Tarunsaic007/local-automl-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <button class="btn btn-ghost btn-small case-toggle" aria-expanded="false">Read case study</button>
+        </div>
+        <div class="case">
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>Getting a first model from a new dataset means repetitive work — profiling, choosing algorithms, comparing metrics — and cloud AutoML tools require uploading data that may be sensitive.</p></div>
+            <div><h4>My implementation</h4><p>A FastAPI service (<span class="mono">POST /submit</span>, <span class="mono">GET /status/{job_id}</span>) with an agent layer that profiles the CSV, detects classification vs. regression, consults a local LLaMA model through Ollama for strategy, then trains candidates (Random Forest, XGBoost, Logistic Regression, SVM and more) and ranks them by accuracy/F1.</p></div>
+            <div class="wide"><h4>Architecture</h4>
+              <div class="flow" role="img" aria-label="Architecture: CSV upload to FastAPI, data profiling, local LLM strategy via Ollama with fallback, model training and comparison, best model returned">
+                <span class="step">CSV upload<small>POST /submit</small></span><span class="arrow">→</span>
+                <span class="step">Data profiling<small>target, type, missing values</small></span><span class="arrow">→</span>
+                <span class="step">Local LLM strategy<small>Ollama · fallback if offline</small></span><span class="arrow">→</span>
+                <span class="step">Train &amp; compare<small>sklearn + XGBoost</small></span><span class="arrow">→</span>
+                <span class="step">Best model<small>metrics via /status</small></span>
+              </div>
+            </div>
+            <div><h4>Technical challenges</h4><ul>
+              <li>The system must keep working when the local LLM is unavailable — a built-in fallback strategy takes over</li>
+              <li>Turning free-form LLM output into a safe, structured modelling plan</li>
+              <li>Async job handling so training doesn't block the API</li>
+            </ul></div>
+            <div><h4>Results</h4><p>Public repository with <strong>5 automated tests passing</strong>. In the recorded demo, a 120-row customer-churn CSV produced a Random Forest as the best model at <strong>87.5% accuracy</strong>, fully automatically. <span class="mono" style="font-size:.82rem">*Demo dataset result, not a benchmark claim.</span></p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ETL -->
+      <article class="project reveal" data-cat="completed">
+        <div class="proj-top"><span class="badge badge-done">Completed · Public repo</span><span class="proj-meta">Personal project</span></div>
+        <h3>Data Warehouse &amp; ETL Pipeline</h3>
+        <p class="summary">An end-to-end ETL pipeline that loads raw operational data into a <strong>star-schema warehouse</strong> — with a twist most tutorials skip: rows that fail <strong>9 data-quality rules</strong> aren't silently dropped, they're <strong>quarantined</strong> with reasons, so bad data is visible and auditable.</p>
+        <div class="proj-results">
+          <span class="result"><b>412 → 400</b> clean rows loaded</span>
+          <span class="result"><b>12</b> rows quarantined with reasons</span>
+          <span class="result"><b>18</b> automated tests passing</span>
+        </div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SQL</span><span class="tag">Star Schema</span><span class="tag">Data Quality</span><span class="tag">Pytest</span></div>
+        <div class="proj-actions">
+          <a class="btn btn-primary btn-small" href="https://github.com/Tarunsaic007/data-warehouse-etl" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <button class="btn btn-ghost btn-small case-toggle" aria-expanded="false">Read case study</button>
+        </div>
+        <div class="case">
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>Analytics on raw operational data breaks quietly: duplicates, missing keys, and invalid values flow into reports, and nobody can tell which numbers to trust.</p></div>
+            <div><h4>My implementation</h4><p>Designed the star schema (fact + dimension tables), built extract/transform/load stages in Python and SQL, and implemented 9 validation rules with a quarantine path that records exactly why each rejected row failed. A PySpark version is documented in the repo alongside the tested pandas path.</p></div>
+            <div class="wide"><h4>Architecture</h4>
+              <div class="flow" role="img" aria-label="Architecture: raw data extraction, transformation, 9 data-quality rules, clean rows to star-schema warehouse, failing rows to quarantine">
+                <span class="step">Raw data<small>412 rows in demo run</small></span><span class="arrow">→</span>
+                <span class="step">Transform<small>clean &amp; conform</small></span><span class="arrow">→</span>
+                <span class="step">9 quality rules<small>validate every row</small></span><span class="arrow">→</span>
+                <span class="step">Star-schema warehouse<small>400 clean rows</small></span><span class="arrow">+</span>
+                <span class="step">Quarantine<small>12 rows, with reasons</small></span>
+              </div>
+            </div>
+            <div><h4>Technical challenges</h4><ul>
+              <li>Quarantine design: reject bad rows without losing them or blocking the load</li>
+              <li>Dimension modelling that keeps analytical queries simple and fast</li>
+              <li>Reconciling counts end-to-end so every input row is accounted for</li>
+            </ul></div>
+            <div><h4>Results</h4><p>Demo run reconciles exactly: <strong>412 raw rows → 400 loaded + 12 quarantined</strong>. Public repository with <strong>18 automated tests passing</strong> on the pandas path.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- In development -->
+      <article class="project reveal" data-cat="development">
+        <div class="proj-top"><span class="badge badge-dev">In development</span><span class="proj-meta">Concept — not yet built</span></div>
+        <h3>AI Job Matching &amp; Resume Analysis Platform</h3>
+        <p class="summary">Planned: a tool that compares a resume against a job description, surfaces matching and missing skills, and explains the gaps in plain language — using embeddings for semantic matching rather than keyword counting. <em>Listed for direction only; there is no code, demo, or metrics to show yet.</em></p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Embeddings</span><span class="tag">NLP</span><span class="tag">FastAPI</span></div>
+      </article>
+
+      <article class="project reveal" data-cat="development">
+        <div class="proj-top"><span class="badge badge-dev">Planned</span><span class="proj-meta">Concept — not yet built</span></div>
+        <h3>LLM Evaluation &amp; Monitoring Platform</h3>
+        <p class="summary">Planned: an evaluation harness for LLM applications — test datasets, automated scoring of answers against expected behaviour, and tracking of quality, latency, and cost over time, so prompt or model changes can be judged with evidence instead of vibes. <em>Listed for direction only; there is no code, demo, or metrics to show yet.</em></p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LLM Evals</span><span class="tag">Guardrails</span><span class="tag">Observability</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">03 · TECHNICAL SKILLS</span>
+      <h2>The toolkit, organized</h2>
+      <p>Core stack across AI, backend, frontend, data, and cloud — the technologies behind the projects and experience above.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><h3>Generative AI &amp; Agents</h3><p class="note">Multi-agent systems and local-first LLM apps</p>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">AutoGen</span><span class="tag">Ollama</span><span class="tag">Prompt Engineering</span><span class="tag">Embeddings</span></div></div>
+      <div class="skill-card reveal"><h3>AI / Machine Learning</h3><p class="note">Classical ML through deep learning and NLP</p>
+        <div class="tags"><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span><span class="tag">BERT</span><span class="tag">NLP</span><span class="tag">Machine Learning</span></div></div>
+      <div class="skill-card reveal"><h3>Languages</h3><p class="note">Python-first, with a full-stack background</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C#</span><span class="tag">JavaScript</span><span class="tag">C++</span><span class="tag">SQL</span></div></div>
+      <div class="skill-card reveal"><h3>Backend</h3><p class="note">APIs that AI features can actually ship on</p>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">.NET</span><span class="tag">Pandas</span></div></div>
+      <div class="skill-card reveal"><h3>Frontend</h3><p class="note">Interfaces for data- and AI-driven products</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Angular</span><span class="tag">HTML / CSS</span></div></div>
+      <div class="skill-card reveal"><h3>Databases</h3><p class="note">Relational modelling and warehousing</p>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">Star Schema</span><span class="tag">ETL</span></div></div>
+      <div class="skill-card reveal"><h3>Cloud &amp; DevOps</h3><p class="note">From local containers to cloud deployment</p>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Git</span><span class="tag">CI/CD</span></div></div>
+      <div class="skill-card reveal"><h3>Engineering Practice</h3><p class="note">How the work gets verified</p>
+        <div class="tags"><span class="tag">Automated Testing</span><span class="tag">Pytest</span><span class="tag">API Design</span><span class="tag">Data Quality</span></div></div>
+      <div class="skill-card reveal"><h3>Currently Exploring</h3><p class="note">Direction of the in-development projects</p>
+        <div class="tags"><span class="tag">LLM Evaluation</span><span class="tag">Guardrails</span><span class="tag">AI Observability</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">04 · EXPERIENCE</span>
+      <h2>Professional experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="when">May – Sep 2025<span>Toronto, Canada</span></div>
+        <div>
+          <h3>AI Research Intern</h3>
+          <p class="org">Kinectrics</p>
+          <p>Applied AI research internship focused on multi-agent LLM systems.</p>
+          <ul>
+            <li>Built a <b>multi-agent AI research assistant</b> with AutoGen — Classifier, Planner, Researcher, and Critic agents with defined roles and handoffs</li>
+            <li>Designed the <b>critic-review loop</b> so research output is challenged and refined before presentation</li>
+            <li>Worked with LLM prompt design per agent role, separating routing, planning, synthesis, and review concerns</li>
+          </ul>
+          <div class="tags"><span class="tag">Python</span><span class="tag">AutoGen</span><span class="tag">LLMs</span><span class="tag">Agentic AI</span></div>
+        </div>
+      </div>
+      <div class="job reveal">
+        <div class="when">Jun 2021 – Aug 2023<span>Mumbai, India</span></div>
+        <div>
+          <h3>Software Engineer (Full-Stack)</h3>
+          <p class="org">TechieBears</p>
+          <p>Full-stack development of business web applications over 2+ years.</p>
+          <ul>
+            <li>Built and maintained web applications with <b>C#/.NET</b> backends and <b>Angular</b> frontends</li>
+            <li>Designed and queried <b>SQL</b> databases supporting application features and reporting</li>
+            <li>Worked across the full delivery cycle — requirements, implementation, debugging, and releases</li>
+          </ul>
+          <div class="tags"><span class="tag">C#</span><span class="tag">.NET</span><span class="tag">Angular</span><span class="tag">SQL Server</span><span class="tag">JavaScript</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">05 · EDUCATION</span>
+      <h2>Education</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu reveal">
+        <span class="years">2024 – 2025</span>
+        <h3>Postgraduate Diploma — Applied AI Solutions</h3>
+        <p class="school">George Brown College · Toronto</p>
+        <p>Applied artificial intelligence: machine learning, deep learning, NLP, and building AI solutions end to end.</p>
+      </div>
+      <div class="edu reveal">
+        <span class="years">2023 – 2024</span>
+        <h3>Postgraduate Diploma — Virtualization &amp; Cloud Computing</h3>
+        <p class="school">Conestoga College · Ontario</p>
+        <p>Cloud infrastructure, virtualization, and the platforms AI systems run on.</p>
+      </div>
+      <div class="edu reveal">
+        <span class="years">2019 – 2021</span>
+        <h3>BSc — Information Technology</h3>
+        <p class="school">Mumbai University · India</p>
+        <p>Undergraduate foundation in software development, databases, and computer systems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">06 · CONTACT</span>
+      <h2>Let's talk about your role</h2>
+      <p>I'm actively looking for AI Engineer, ML Engineer, Generative AI, Agentic AI, Python, and full-stack software roles in the GTA or remote across Canada. Full-time work permit holder — no sponsorship required, available for immediate start.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-cards reveal">
+        <a class="contact-card" href="mailto:tarunsaic007@gmail.com">
+          <span class="ico" aria-hidden="true">✉</span>
+          <span><small>Email</small><b>tarunsaic007@gmail.com</b><span class="sub">Fastest way to reach me</span></span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/tarunsai-chukkala" target="_blank" rel="noopener">
+          <span class="ico" aria-hidden="true">in</span>
+          <span><small>LinkedIn</small><b>linkedin.com/in/tarunsai-chukkala</b><span class="sub">Profile, project demos &amp; experience</span></span>
+        </a>
+        <a class="contact-card" href="https://github.com/Tarunsaic007" target="_blank" rel="noopener">
+          <span class="ico" aria-hidden="true">⌥</span>
+          <span><small>GitHub</small><b>github.com/Tarunsaic007</b><span class="sub">Public code for the projects above</span></span>
+        </a>
+        <div class="contact-card">
+          <span class="ico" aria-hidden="true">◎</span>
+          <span><small>Location</small><b>Toronto / GTA, Ontario, Canada</b><span class="sub">Open to GTA on-site/hybrid &amp; remote Canada</span></span>
+        </div>
+        <div class="copy-row">
+          <button class="btn btn-ghost btn-small" id="copyEmail" type="button">Copy email address</button>
+          <span class="copy-msg" id="copyMsg" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h3>Send a message</h3>
+        <p>Fill this in and it opens a ready-to-send email in your mail app — nothing is stored on this page.</p>
+        <div class="field-row">
+          <div class="field">
+            <label for="fName">Your name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="Jane Recruiter" required />
+          </div>
+          <div class="field">
+            <label for="fCompany">Company / role</label>
+            <input id="fCompany" name="company" type="text" autocomplete="organization" placeholder="Acme — AI Engineer" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="fSubject">Subject</label>
+          <input id="fSubject" name="subject" type="text" placeholder="Opportunity: AI Engineer role" required />
+        </div>
+        <div class="field">
+          <label for="fMessage">Message</label>
+          <textarea id="fMessage" name="message" placeholder="Hi Tarunsai, I came across your portfolio and…" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%">Compose email to Tarunsai →</button>
+        <p class="form-note" id="formNote">Opens your email app addressed to tarunsaic007@gmail.com.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <p>© <span id="year">2026</span> Tarunsai Chukkala · Toronto/GTA, Ontario, Canada</p>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/Tarunsaic007" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/tarunsai-chukkala" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tarunsaic007@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+
+    <details class="checklist">
+      <summary>Preview checklist — for Tarunsai, before sharing this with recruiters</summary>
+      <ul>
+        <li><b>Resume PDF:</b> the “Request Resume” buttons currently open an email request. Supply the final resume PDF (or a public link to it) to turn them into a direct download.</li>
+        <li><b>Public link:</b> this is a preview. Once you approve it, publish it to a public URL, then add that link to your resume header and LinkedIn (Featured / contact info) — not before.</li>
+        <li><b>Photo (optional):</b> a professional headshot for the hero would strengthen first impressions; the layout works without one.</li>
+        <li><b>Live demos (optional):</b> project demos currently live on your LinkedIn project entries. Public demo links or embedded GIFs can be added to each project card.</li>
+        <li><b>Review the wording:</b> especially the Kinectrics internship description and the two “in development” concepts — edit or remove anything that doesn't match how you'd present it.</li>
+        <li><b>Updating:</b> this page is a single self-contained HTML file — text, projects, and links can be edited in one place and re-published. For a custom domain later, the same file can be hosted free on GitHub Pages, Netlify, or Vercel.</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* Mobile nav */
+  var menuBtn = document.getElementById("menuBtn");
+  var navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    menuBtn.textContent = open ? "✕" : "☰";
+  });
+  navLinks.addEventListener("click", function(e){
+    if (e.target.tagName === "A") {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    }
+  });
+
+  /* Project filters */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var projects = document.querySelectorAll(".project");
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      filterBtns.forEach(function(b){ b.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      var f = btn.getAttribute("data-filter");
+      projects.forEach(function(card){
+        var show = (f === "all" || card.getAttribute("data-cat") === f);
+        card.hidden = !show;
+        if (show) card.classList.add("in");
+      });
+    });
+  });
+
+  /* Case-study expanders */
+  document.querySelectorAll(".case-toggle").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var panel = btn.closest(".project").querySelector(".case");
+      var open = panel.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Hide case study" : "Read case study";
+    });
+  });
+
+  /* Copy email */
+  var copyBtn = document.getElementById("copyEmail");
+  var copyMsg = document.getElementById("copyMsg");
+  copyBtn.addEventListener("click", function(){
+    var email = "tarunsaic007@gmail.com";
+    function done(){ copyMsg.textContent = "Copied ✓"; setTimeout(function(){ copyMsg.textContent = ""; }, 2600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done, function(){ copyMsg.textContent = email; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = email; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch(e){ copyMsg.textContent = email; }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Contact form -> mailto */
+  var form = document.getElementById("contactForm");
+  var note = document.getElementById("formNote");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("fName").value.trim();
+    var company = document.getElementById("fCompany").value.trim();
+    var subject = document.getElementById("fSubject").value.trim();
+    var message = document.getElementById("fMessage").value.trim();
+    if (!name || !subject || !message) {
+      note.textContent = "Please add your name, a subject, and a message first.";
+      note.style.color = "#fbbf24";
+      return;
+    }
+    var body = message + "\n\n— " + name + (company ? "\n" + company : "");
+    var a = document.createElement("a");
+    a.href = "mailto:tarunsaic007@gmail.com?subject=" +
+      encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    note.textContent = "Your email app should open with the message ready to send.";
+    note.style.color = "";
+  });
+
+  /* Subtle reveal on scroll */
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
