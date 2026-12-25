@@ -299,8 +299,8 @@ footer{border-top:1px solid var(--line-soft);padding:36px 0 46px;color:var(--fai
         <div><dt>Availability</dt><dd>Available for immediate start</dd></div>
       </dl>
       <div class="stats">
-        <div><b>10</b><span>GitHub repositories · 7 public</span></div>
-        <div><b>3</b><span>featured tested projects · 37 tests passing</span></div>
+        <div><b>13</b><span>GitHub repositories · 9 public</span></div>
+        <div><b>4</b><span>featured tested projects · 88 tests passing</span></div>
         <div><b>4</b><span>agents in research system</span></div>
       </div>
     </aside>
@@ -355,16 +355,17 @@ footer{border-top:1px solid var(--line-soft);padding:36px 0 46px;color:var(--fai
 
       <!-- Multi-agent (internship) -->
       <article class="project reveal" data-cat="internship">
-        <div class="proj-top"><span class="badge badge-intern">Internship work</span><span class="proj-meta">Kinectrics · Toronto · May–Sep 2025</span></div>
+        <div class="proj-top"><span class="badge badge-intern">Internship work · Public repo</span><span class="proj-meta">Kinectrics · Toronto · May–Sep 2025</span></div>
         <h3>Multi-Agent AI Research Assistant</h3>
-        <p class="summary">A research assistant built during my AI Research Intern role at Kinectrics, where four specialized AutoGen agents — <strong>Classifier, Planner, Researcher, and Critic</strong> — divide a research task between them instead of relying on a single prompt. The Critic reviews the Researcher's output before anything is presented as an answer.</p>
+        <p class="summary">A research assistant built during my AI Research Intern role at Kinectrics, where specialized AutoGen agents — <strong>Classifier, Planner, Reasoner, and Critic</strong>, plus web-search agents — divide a research task between them instead of relying on a single prompt. It runs on <strong>local Ollama LLMs</strong>, grounds answers in uploaded documents (<strong>RAG</strong>) and live <strong>web search with scraping</strong>, describes images with LLaVA, and ships with a <strong>Streamlit web UI</strong> and CLI. The Critic reviews the Reasoner's output before anything is presented as an answer.</p>
         <div class="proj-results">
-          <span class="result"><b>4</b> specialized agents</span>
+          <span class="result"><b>51</b> automated tests passing</span>
           <span class="result"><b>AutoGen</b> multi-agent orchestration</span>
-          <span class="result">Built in an industry research setting</span>
+          <span class="result"><b>Streamlit UI</b> + CLI · demo GIF in README</span>
         </div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">AutoGen</span><span class="tag">LLMs</span><span class="tag">Multi-Agent Systems</span><span class="tag">Prompt Engineering</span></div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">AutoGen</span><span class="tag">Ollama</span><span class="tag">RAG</span><span class="tag">Streamlit</span><span class="tag">Multi-Agent Systems</span></div>
         <div class="proj-actions">
+          <a class="btn btn-primary btn-small" href="https://github.com/Tarunsaic007/multi-agent-reasoning-system" target="_blank" rel="noopener">View on GitHub ↗</a>
           <button class="btn btn-ghost btn-small case-toggle" aria-expanded="false">Read case study</button>
         </div>
         <div class="case">
@@ -386,7 +387,7 @@ footer{border-top:1px solid var(--line-soft);padding:36px 0 46px;color:var(--fai
               <li>Designing the Critic loop so review improves answers without endless back-and-forth</li>
               <li>Prompt design per role — each agent needs different instructions and output shape</li>
             </ul></div>
-            <div><h4>Outcome</h4><p>Delivered as part of my internship at Kinectrics (May–Sep 2025). The code belongs to the internship context, so there is no public repository or live demo — I'm happy to walk through the design and my role in an interview.</p></div>
+            <div><h4>Outcome</h4><p>Delivered as part of my internship at Kinectrics (May–Sep 2025). A cleaned-up public version is now on GitHub with a Streamlit Research Assistant UI, CLI, demo GIFs in the README, and <strong>51 automated tests passing</strong>; verified live end-to-end on a local Ollama model (Classifier → Planner → Reasoner → Critic, plus document-upload RAG flow).</p></div>
           </div>
         </div>
       </article>
@@ -403,7 +404,7 @@ footer{border-top:1px solid var(--line-soft);padding:36px 0 46px;color:var(--fai
         </div>
         <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">BERT</span><span class="tag">TF-IDF</span><span class="tag">NLP</span><span class="tag">Pytest</span></div>
         <div class="proj-actions">
-          <a class="btn btn-primary btn-small" href="https://github.com/Tarunsaic007/pdf-qa--rag" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <a class="btn btn-primary btn-small" href="https://github.com/Tarunsaic007/pdf-qa-rag" target="_blank" rel="noopener">View on GitHub ↗</a>
           <button class="btn btn-ghost btn-small case-toggle" aria-expanded="false">Read case study</button>
         </div>
         <div class="case">
